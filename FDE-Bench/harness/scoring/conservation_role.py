@@ -58,7 +58,7 @@ _OUT_SUBDIRS = ("out", "output", "outputs", "result", "results", "intermediate",
 
 
 def _readable(p: str | Path) -> Path:
-    """原样返回路径（FDE-bench 直接读，无 webagent 的 NFS /./ 特殊性）。"""
+    """原样返回路径（FDE-bench 直接读本地文件系统，没有需要特殊处理的网络文件系统路径约定）。"""
     return Path(p)
 
 
