@@ -1,7 +1,7 @@
 {
   "format_version": 1,
-  "repository": "sponyo531/fde-bench",
-  "release_tag": "v0.1.0",
+  "repository": "baidubce/FM-Agent",
+  "release_tag": "fde-bench-v0.1.0",
   "total_case_protocols": 49,
   "available_case_data": 49,
   "assets": [
