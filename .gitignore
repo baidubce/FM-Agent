@@ -21,3 +21,6 @@
 Network Trash Folder
 Temporary Items
 .apdisk
+
+# Claude Code local machine settings (personal permissions, not for publishing)
+**/.claude/settings.local.json
