@@ -1,6 +1,6 @@
 # 模型单价（$/1M token）
 #
-# 来源：webagent-experiment-log/模型价格表.md —— 唯一权威，改价请先改那份。
+# 来源：内部模型价格表，改价请先改那份再同步到此处。
 # 与 config.toml 分开：单价是公共数据，进版本库共享；config.toml 含端点不入库。
 #
 #   cache_write 缺省  = 该模型无独立缓存创建价，按 input 价兜底

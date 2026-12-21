@@ -33,10 +33,10 @@ from harness.backends.registry import runner_from_config  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[2]
 
-# 抽取器必须使用最小配置：只含 provider/model，不得继承 webagent 的
-# 项目专用 skills 或插件。此前为了复用 provider
-# provider 直接复制整个 webagent/opencode，导致纯文件转换任务被业务 Agent 的
-# 强制澄清/规划/委派流程干扰，Kimi 尤其容易以 UnknownError 中止。
+# 抽取器必须使用最小配置：只含 provider/model，不得继承被测 agent 那套
+# 项目专用 skills 或插件。此前为了复用 provider 配置直接整份复制了被测
+# agent 的 opencode 配置，导致纯文件转换任务被业务 agent 的强制澄清/
+# 规划/委派流程干扰，Kimi 尤其容易以 UnknownError 中止。
 EXTRACTOR_OPENCODE = REPO / "harness" / "scoring" / "extractor_opencode"
 
 

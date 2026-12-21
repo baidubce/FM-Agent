@@ -8,7 +8,7 @@
 #   ① 它只有 6/22 个科学计算包，缺 ortools / pulp / cvxpy / highspy / torch /
 #      xgboost 等 —— 这些是组合优化和 ML case 的核心求解器；
 #   ② 它只有 opencode + claude-code 两个脚手架，缺 codex / gemini / kimi / openhands；
-#   ③ webagent 靠 PYTHONPATH 挂共享目录补包，而那是可变共享状态——
+#   ③ 它靠 PYTHONPATH 挂共享目录补包，而那是可变共享状态——
 #      实测一次 `pip install --upgrade` 顺带升级 + 超时中断，就让 numpy 的
 #      openblas .so 半写、numpy/cv2/matplotlib 集体 import 失败，而三个 submit
 #      脚本都挂着它。依赖必须固化进镜像。
