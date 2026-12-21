@@ -4,6 +4,8 @@
 
 [项目主页](https://baidubce.github.io/FM-Agent/FDE-Bench/) · [论文 (arXiv)](https://arxiv.org/abs/2610.14539) · [案例目录](case/) · [数据下载](DATA.md) · [贡献指南](CONTRIBUTING.md) · [English](README.md)
 
+**已被 ICLR 2027 接收。**
+
 ## 这是什么
 
 现有 agent 评测集把题目写清楚了——目标函数、约束、数据口径、提交格式全给。
