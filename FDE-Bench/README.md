@@ -4,6 +4,8 @@
 
 [Project page](https://baidubce.github.io/FM-Agent/FDE-Bench/) · [Paper (arXiv)](https://arxiv.org/abs/2610.14539) · [Case inventory](case/) · [Data download](https://github.com/baidubce/FM-Agent/releases/tag/fde-bench-v0.1.0) · [Quick start](#quick-start) · [Contributing](CONTRIBUTING.md) · [中文说明](README.zh-CN.md)
 
+**Accepted at ICLR 2027.**
+
 FDE-Bench evaluates whether an agent can turn an incomplete business request into a deliverable that meets the customer's requirements. It separates asking the right clarification questions from producing a valid, useful solution.
 
 The benchmark contains **49 cases: 29 combinatorial-optimization tasks and 20 machine-learning tasks**, with **266 annotated clarification targets**. Cases cover manufacturing, logistics, energy, retail, finance, and engineering. Each includes an initial request, business data, complete requirements, a deterministic delivery evaluator, and a customer-accepted FDE reference deliverable.

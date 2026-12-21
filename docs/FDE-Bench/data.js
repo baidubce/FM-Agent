@@ -657,7 +657,7 @@ window.FDE_DATA = {
   "affiliations": [
     {
       "id": 1,
-      "name": "FM Agent Team, Baidu AI Cloud"
+      "name": "Famou Agent Team, Baidu AI Cloud"
     },
     {
       "id": 2,
